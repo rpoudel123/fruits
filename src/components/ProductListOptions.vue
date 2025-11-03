@@ -123,7 +123,7 @@ export default {
         this.loading = true;
         this.error = null;
 
-        const response = await fetch('./products.json');
+        const response = await fetch('https://raw.githubusercontent.com/rpoudel123/fruits/refs/heads/main/products.json');
 
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
