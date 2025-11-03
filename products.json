@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "price": 1.25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Banana",
+      "price": 0.85,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Orange",
+      "price": 1.1,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Strawberry",
+      "price": 3.5,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Grapes",
+      "price": 2.75,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Table_grapes_on_white.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Pineapple",
+      "price": 4.2,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Mango",
+      "price": 2.95,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Blueberry",
+      "price": 4.25,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Blueberries.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Broccoli",
+      "price": 2.15,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Broccoli_and_cross_section_edit.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Tomato",
+      "price": 1.65,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Tomato_je.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Lemon",
+      "price": 0.75,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lemon.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Pear",
+      "price": 1.55,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pears.jpg"
+    }
+  ]
+}
